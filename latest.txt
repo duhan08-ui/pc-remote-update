@@ -1,5 +1,5 @@
-3045022036c36ce3dce3fd78d750fd21c0a915d45467e17eb684087d1baafb13d08b8846022100c5f6b713b6896d11095f47dcf69c62c6845b517f79d79f5fc93e2f65029d5ee4
+3045022100c414ee86039ce809ecf64ebbf11bdc7e1d0e716d87eaf081ba1a483af704fde202201a326d1fed2b7cab05947d07ac01323c4e28cfc8200b3a1a890ce513908a1f1d
 pcremote-update-1
-pc=8|0.8|files/pcremote-8.exe|0d54e210646c6fb144ac49234ceb8c96979f1786ad0321e38028f6d1ccbde1b6|3414528
-app=8|0.8|files/pcremote-8.apk|b76aa979b196e16af4d6ebed960c22525748638f1d38df478b87a61680a3c2c5|123578
-note=PC 창과 앱을 같은 모양으로 새로 디자인했어요. 자주 쓰는 단추를 크게, 메뉴를 묶어서 정리했어요.
+pc=9|0.9|files/pcremote-9.exe|3e84d0f1f1157833d51e6d5a83f0682ac814adde04ab045e8bbac581224dda1a|3414528
+app=9|0.9|files/pcremote-9.apk|21709bbd66978e3a38610623db44f528d2a5dd44be7d86b40261a47528d14732|123578
+note=마우스 끌기를 쉽게 고치고 [끌기] 단추를 넣었어요. 화질을 높였고, 모니터를 아래 단추로 바로 바꿔요. 접속하면 PC 창이 작업 표시줄로 내려가요.
