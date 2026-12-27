@@ -1,5 +1,5 @@
-3045022100c414ee86039ce809ecf64ebbf11bdc7e1d0e716d87eaf081ba1a483af704fde202201a326d1fed2b7cab05947d07ac01323c4e28cfc8200b3a1a890ce513908a1f1d
+3045022065d797fcf84f78d379514209031fead0c2262fa248a53a5645f2d59aaaf11cb1022100d9770fbfb7f2375fe11c9e7a32663eb2909996a73c8eae9a7a9cd33d5e3af190
 pcremote-update-1
-pc=9|0.9|files/pcremote-9.exe|3e84d0f1f1157833d51e6d5a83f0682ac814adde04ab045e8bbac581224dda1a|3414528
-app=9|0.9|files/pcremote-9.apk|21709bbd66978e3a38610623db44f528d2a5dd44be7d86b40261a47528d14732|123578
-note=마우스 끌기를 쉽게 고치고 [끌기] 단추를 넣었어요. 화질을 높였고, 모니터를 아래 단추로 바로 바꿔요. 접속하면 PC 창이 작업 표시줄로 내려가요.
+pc=10|1.0|files/pcremote-10.exe|f038e09d039e0dede8f36db2e5c7dc0468b63edd1c91388252b8af960dd405ae|3461632
+app=10|1.0|files/pcremote-10.apk|d59f49d6afff69b5f5203553a563368d72633f31f685ab6d8615e23ed77ef9e0|123578
+note=바탕화면 위젯을 넣었어요(윈도우 켤 때 자동 실행). 움직임이 없는 모니터가 까맣게 보이던 문제를 고쳤어요. 접속이 끝나면 PC를 잠글지 고를 수 있어요.
