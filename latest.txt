@@ -1,5 +1,5 @@
-3045022065d797fcf84f78d379514209031fead0c2262fa248a53a5645f2d59aaaf11cb1022100d9770fbfb7f2375fe11c9e7a32663eb2909996a73c8eae9a7a9cd33d5e3af190
+3045022100a1e8487f9fd0373ed6307e128ae756a4d4e5b86c1664b4e9c5786438491400b402203aa1370cc93e9da4a04034342cdf26c54ed85d6c6bd23b6c4e644d848bed73ac
 pcremote-update-1
-pc=10|1.0|files/pcremote-10.exe|f038e09d039e0dede8f36db2e5c7dc0468b63edd1c91388252b8af960dd405ae|3461632
+pc=11|1.1|files/pcremote-11.exe|4674a81d277b14d4efb92b87f8c1ecefee94c219d6060c68c7655407493cbb01|3465216
 app=10|1.0|files/pcremote-10.apk|d59f49d6afff69b5f5203553a563368d72633f31f685ab6d8615e23ed77ef9e0|123578
-note=바탕화면 위젯을 넣었어요(윈도우 켤 때 자동 실행). 움직임이 없는 모니터가 까맣게 보이던 문제를 고쳤어요. 접속이 끝나면 PC를 잠글지 고를 수 있어요.
+note=접속하면 위젯이 작업 표시줄로 내려가요. 화살표를 밀어서 왼쪽 모니터로 돌아가지 못하던 문제를 고쳤어요.
