@@ -1,5 +1,5 @@
-3045022100b07682cbac9065e947c42f0ac056603bafebe33dbd97a9fefea912647bf2bfeb02201ce19e611181785ecb39690f781e3a2cabe1b0a3500e4afd79e4d3cae2beb02b
+304502202a6deef455e4b2e715659df01f1dd9b33bfbee7bcdda14139bf3bc5b09adbd84022100d20cab17223b163ff52423d40168ce2bdceddefd4a4875b37e1bc190b898970f
 pcremote-update-1
-pc=24|1.14|files/pcremote-24.exe|844a2ae960de40a4735df218efe650e0b7e5edc96f2295f8505095fedd262d81|4575744
-app=24|1.14|files/pcremote-24.apk|6aac908542967aa0550010741d8bc21b8816d9822887a6fca833598b9e28b633|164629
-note=화면을 책장 넘기듯 넘겨요. 다른 기기에서 쓰던 접속을 이어받을 수 있어요. 파일을 차례로 보내고, 끝내기 전에 물어봐요.
+pc=25|1.15|files/pcremote-25.exe|928eafcff9840131fdcc02807188f0e12950566eb20aec0c41ff1bf7e02ac8ba|4605440
+app=25|1.15|files/pcremote-25.apk|c7e09cf04aa8f5b4225cf34780c34d14a7d75c9738811e439aa81eb1306524ae|164629
+note=화면이 덜 끊겨요. 느린 망에서도 반응이 빨라요. 메뉴에서 초당 몇 장이 오는지 볼 수 있어요.
