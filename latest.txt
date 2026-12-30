@@ -1,5 +1,5 @@
-3046022100cdd3b760ab2f917f844481c5929223f9be960cac5c74ecabcdeeb395f47494de02210093b7d8f3f15c3d150dbcb44e5fc4f192349bca2e950af21c0d0a889e76e06a29
+3046022100dc75c7037073f797e8c61d7c5c305dabc05f3baea8360f7abdbc7e7f0a9cfb39022100fe0ed6f5641dea31317cea047938901ac74dd968266af796eafe98d33baf41af
 pcremote-update-1
-pc=40|1.30|files/pcremote-40.exe|9528f6012038661dc90ee07d7ab0ae185c962bf234ed2a4ca04a4bc7e73366d8|5148160
-app=40|1.30|files/pcremote-40.apk|aee7dc8e57f0b1b05b7e0d59c23024acfe90947225b694fede95cabb9fb9df14|201493
-note=길게 눌렀다 떼면 오른쪽 클릭이 돼요. 접속 중에 제거하면 PC를 먼저 잠그고, 복구 키와 자판의 불편한 점을 고쳤어요.
+pc=41|1.31|files/pcremote-41.exe|cf7d6d8e74b4fda9bbd0fe35174753b617e8172e7fc542e812238eca409a4a09|5158912
+app=41|1.31|files/pcremote-41.apk|6e3d07861432b756e7c409bf9e88c59eb7eaec8b440a43b608b2613e9d70d30e|205589
+note=두 손가락을 길게 눌러도 오른쪽 클릭이 돼요. 점검에서 찾은 나머지 문제를 모두 고쳤어요.
