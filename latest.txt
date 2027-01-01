@@ -1,5 +1,5 @@
-30450220247e63cf5bc619258c270ed7624a799a96de17fdbc8d072acd3d14c5a82518960221008962f8cc7a1369f7612892979eefafbf82945c00d3ddfb8c4d350d7ef91a68a2
+3045022100c946684d3587d7a5e4390f7780f8b893b5839ef37fd7f0e4117a0bcac148aceb022063f5e9e2bfdb108cba2e13fecab819f688d966888b269dbd9b173e0ea55dcd77
 pcremote-update-1
-pc=70|정식 1.8|files/pcremote-70.exe|bd6e5bc8c608c84e2e6b3186abeca3630f31197ba8911c89024a81d37400f1b4|5438464
-app=70|정식 1.8|files/pcremote-70.apk|5f4838595c083ff7ba2fa6a738902f5f31922e7116d2e440dd615679c2452e40|250645
-note=친구 도와주기의 이름을 원격 지원으로 바꿨어요
+pc=71|정식 1.9|files/pcremote-71.exe|b5c081af1be7a8be046c7fe3def904da93dfa22dff11f45c3a1d6cc615a3468a|5448704
+app=71|정식 1.9|files/pcremote-71.apk|b2beb4d0d6e9f53b96a3202ed9a08b5eee60b2ac98fdcfc9c137fc6425ae1cb6|250645
+note=원격 지원 보안을 높였어요. 남이 꾸민 링크를 막고, 실수로 허용되지 않게 하고, 링크를 만든 사람의 인증된 이름을 보여 줘요.

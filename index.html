@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-DyBY5z7nUcvVc/ek0wtYxU/hO0/Xt64RxI1HTL6zcvM='; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>PC 원격 접속 - 지원 받기</title>
 <style>
@@ -54,6 +55,7 @@ li span{color:var(--dim);font-size:16px}
 </main>
 <script>
 (function () {
+  if (top !== self) return; // 다른 사이트가 이 페이지를 자기 화면에 끼워 넣으면 아무것도 보여 주지 않는다
   var t = (location.hash || "").slice(1).toLowerCase(), $ = function (i) { return document.getElementById(i); };
   var good = /^[a-z2-7]{52}$/.test(t), win = /Windows NT/.test(navigator.userAgent);
   $(good ? win ? "ok" : "else" : "bad").hidden = false; $("care").hidden = !good;
