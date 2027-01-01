@@ -1,5 +1,5 @@
-3045022100c946684d3587d7a5e4390f7780f8b893b5839ef37fd7f0e4117a0bcac148aceb022063f5e9e2bfdb108cba2e13fecab819f688d966888b269dbd9b173e0ea55dcd77
+304402202c1e51fd8ce06b6efa79a2b047a8c475f3e4564e2742446fec09482ce15ff4d602202fe2a6bf167b2e4156ecb79a8c05d2565cd13d4c5b814f2350cb2c32cfbec406
 pcremote-update-1
-pc=71|정식 1.9|files/pcremote-71.exe|b5c081af1be7a8be046c7fe3def904da93dfa22dff11f45c3a1d6cc615a3468a|5448704
-app=71|정식 1.9|files/pcremote-71.apk|b2beb4d0d6e9f53b96a3202ed9a08b5eee60b2ac98fdcfc9c137fc6425ae1cb6|250645
-note=원격 지원 보안을 높였어요. 남이 꾸민 링크를 막고, 실수로 허용되지 않게 하고, 링크를 만든 사람의 인증된 이름을 보여 줘요.
+pc=72|정식 1.10|files/pcremote-72.exe|d6245f79b164a30068983f0abd2a5619f49efd8f81793145a49a5bfd6bbdb261|5474304
+app=72|정식 1.10|files/pcremote-72.apk|3eb62258891e00cf780effc42370bce49dc57d9f88f3fd9bfac29879ba97073d|254741
+note=보안을 더 높였어요. 누가 접속 자리를 차지해 못 들어오게 하는 것을 막고, 원격 지원에서 상대 PC가 멋대로 보내는 글과 파일을 받지 않아요.
